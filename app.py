@@ -29,17 +29,58 @@ def home():
     students = get_students()
 
     page = """
-    <h1>Student Information System</h1>
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Student Information System</title>
 
-    <form action="/add" method="post">
-        <input name="id" placeholder="Student ID" required>
-        <input name="name" placeholder="Student Name" required>
-        <input name="department" placeholder="Department" required>
-        <button type="submit">Add Student</button>
-    </form>
+        <style>
+            body {
+                font-family: Arial;
+                background-color: #f2f4f8;
+                text-align: center;
+                padding: 30px;
+            }
 
-    <h2>Students</h2>
-    <ul>
+            h1 {
+                color: #2c3e50;
+            }
+
+            input {
+                padding: 10px;
+                margin: 5px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            button {
+                padding: 10px 20px;
+                background-color: #3498db;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            li {
+                margin: 10px;
+                list-style: none;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Student Information System</h1>
+
+        <form action="/add" method="post">
+            <input name="id" placeholder="Student ID" required>
+            <input name="name" placeholder="Student Name" required>
+            <input name="department" placeholder="Department" required>
+            <button type="submit">Add Student</button>
+        </form>
+
+        <h2>Students</h2>
+        <ul>
     """
 
     for student in students:
